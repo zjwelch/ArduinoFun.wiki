@@ -31,3 +31,16 @@
 
   Power provided by USB 5v power AND/OR LiPoly 3.7v 1200mAh battery
   connected to LM3671 3.3v Buck Converter Breakout - 600mA max
+
+    2.4" TFT FeatherWing ILI9341 Touchscreen (TFT)
+    *Connections are hard bonded due to rear mounting and defined in config.h
+    
+    TFT STMPE_CS -> HFE 16
+    TFT TFT_CS   -> HFE 0
+    TFT TFT_DC   -> HFE 15
+    TFT SD_CS    -> HFE 2
+    //Used simultaneously for touch input and/or SD card read
+    TFT MISO     -> HFE MISO/12
+    TFT MOSI     -> HFE MOSI/13
+    TFT SCK      -> HFE SCK/14
+
