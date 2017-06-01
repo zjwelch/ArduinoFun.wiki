@@ -23,7 +23,7 @@ This system is based on the idea that applying basic "best practices" from a who
 6. Sensors should be placed so that they are not directly above or adjacent to either source or return ducts.
 7. Each source duct run ought to have an electronic damper installed that interfaces with this system.
 8. There is a primary modern smart/learning thermostat installed that controls the forced air furnace/coil system.
-*  Oddly shaped rooms or rooms with multiple exterior walls/windows may need additional registers and/or air 
+** Oddly shaped rooms or rooms with multiple exterior walls/windows may need additional registers and/or air 
    flow methods beyond the scope of this system.
 ** Boiler systems or supplemental steam heat systems may still work with this system, but performance and 
    effectiveness cannot be assumed and may vary wildly.
