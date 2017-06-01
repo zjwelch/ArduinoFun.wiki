@@ -1,3 +1,6 @@
+  This library is based on the HUZZAH FEATHER ESP8266 Adafruit board (HFE)
+  It will eventually be converted to work with the new Adafruit HUZZAH ESP32 board (HE32)
+
   Attached devices:
 
   2.4" TFT FeatherWing ILI9341 Touchscreen (TFT)
